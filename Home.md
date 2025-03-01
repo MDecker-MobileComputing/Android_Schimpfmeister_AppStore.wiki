@@ -1,4 +1,9 @@
-Schimpfmeister ist eine einfache Android-App, die lustige Schimpfwörter erzeugt wie z.B. "Kochende Schnodderschrulle" oder "Wüster Würgfänger" erzeugt.
+Schimpfmeister ist eine einfache Android-App, die lustige Schimpfwörter erzeugt wie die folgenden Bespiele erzeugt:
+* Einarmige Flötenschabracke
+* Lumpige Schnarchhexe
+* Kochende Schnodderschrulle
+* Wüster Würgfänger
+
 
 Die App ist ein Portierung von Schimpfolino, einem mikrocontroller-basiertem Gadget von Nikolai Radke:
 * [Homepage von Schimpfolino](https://nikolairadke.de/monstermaker/schimpfolino.html)
