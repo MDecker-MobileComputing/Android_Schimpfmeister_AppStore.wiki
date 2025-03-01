@@ -1,0 +1,1 @@
+Die App erfasst keinerlei personenbezogene Daten.
