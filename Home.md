@@ -1,1 +1,41 @@
 Schimpfmeister ist eine einfache Android-App, die lustige Schimpfwörter erzeugt.
+
+Die App ist ein Portierung von Schimpfolino, einem mikrocontroller-basiertem Gadget von Nikolai Radke:
+* [Homepage von Schimpfolino](https://nikolairadke.de/monstermaker/schimpfolino.html)
+* [GitHub Repo von Schimpfolino](https://github.com/NikolaiRadke/Schimpfolino)
+
+Der Autor der Schimpfmeister-App steht nicht in Verbindung zu Schimpfolino.
+
+<br>
+
+----
+
+## Der Schimpfolino-Algorithmus ##
+
+Die App "Schimpfmeister" verwendet den Schimpfolino-Algorithmus, wobei die Wortlisten von Schimpfolino leicht modifiziert wurden.
+
+In der App sind die folgenden Wortlisten eingebaut, die jeweils aus ca. 150 Einträgen bestehen.
+* Adjektive
+* Substantiv für Wortanfang
+* Substantiv Maskulinum
+* Substantiv Femininum
+* Substantiv Neutrum
+
+Für die Erzeugung einer Beschimpfung wird folgender Algorithmus verwendet:
+* Es wird ein zufälliger Genus (grammatikalisches Geschlecht) ausgewählt: Maskulinum, Femininum, Neutrum
+* Es wird ein Eintrag aus der Wortliste "Adjektive" gewählt.
+* Wenn als Genus das Maskulinum ausgewählt wurde, dann wird an das Adjektiv ein "r" angehängt;
+  wenn als Genus das Neutrum ausgewählt wurde, dann wird an das Adjektiv ein "s" angehängt.
+* Es wird dann ein Eintrag aus der Wortliste "Substantiv für Wortanfang" gewählt (Substantiv 1).
+* Passend zum gewählten Genus wird ein Eintrag aus der Wortliste "Substantiv Maskulinum", "Substantiv Femininum" oder "Substantiv Neutrum" ausgewählt
+  (Substantiv 2).
+* Es kann dann das Schimpfwort zusammengebaut werden: "Adjektiv" "Substantiv 1" "Substantiv2"
+
+----
+
+## Versionen ##
+
+| Version | Build-Zeitpunkt | Beschreibung |
+| ------- | --------------- | ------------ |
+| 1.0     | 01.03.2025      | Erste Version für AppStore-Veröffentlichung |
+| ...     | ...             | .... |
