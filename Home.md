@@ -19,6 +19,13 @@ Der Autor der Schimpfmeister-App steht nicht in Verbindung zu Schimpfolino.
 
 Die App "Schimpfmeister" verwendet den Schimpfolino-Algorithmus, wobei die Wortlisten von Schimpfolino leicht modifiziert wurden.
 
+Die Schimpfwörter sind nach folgendem Muster aufgebaut:
+```
+<Adjektiv> <Substantiv1><Substantiv2>
+```
+
+<br>
+
 In der App sind die folgenden Wortlisten eingebaut, die jeweils aus ca. 150 Einträgen bestehen.
 * Adjektive
 * Substantiv für Wortanfang
