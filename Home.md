@@ -58,6 +58,6 @@ Durch die Kombination der Einträge aus den verschiedenen Wortlisten ergeben sic
 | Version | Build-Zeitpunkt | Beschreibung | APK-Datei |
 | ------- | --------------- | ------------ | --------- |
 | 1.0     | 01.03.2025      | Erste Version für AppStore-Veröffentlichung | [Release 1.0](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.0) |
-| ...     | ...             | .... | ... |
+| 1.1     | ...             | <div>[Kein neues Schimpfwort bei Display-Drehung mehr](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/issues/2)<br>...</div> | ... |
 
 <br>
