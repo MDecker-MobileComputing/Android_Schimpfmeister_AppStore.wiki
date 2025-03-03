@@ -8,6 +8,7 @@ Schimpfmeister ist eine einfache Android-App, die lustige Schimpfwörter erzeugt
 Die App ist ein Portierung von Schimpfolino, einem mikrocontroller-basiertem Gadget von Nikolai Radke:
 * [Homepage von Schimpfolino](https://nikolairadke.de/monstermaker/schimpfolino.html)
 * [GitHub Repo von Schimpfolino](https://github.com/NikolaiRadke/Schimpfolino)
+* [Artikel über Schimpfolino auf heise.de](https://heise.de/-9857007)
 
 Der Autor der Schimpfmeister-App steht nicht in Verbindung zu Schimpfolino.
 
