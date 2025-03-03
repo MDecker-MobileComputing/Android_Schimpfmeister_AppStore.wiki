@@ -23,6 +23,7 @@ Die Schimpfwörter sind nach folgendem Muster aufgebaut:
 ```
 <Adjektiv> <Substantiv1><Substantiv2>
 ```
+Die beiden Substantive ergeben ein Komposition.
 
 <br>
 
