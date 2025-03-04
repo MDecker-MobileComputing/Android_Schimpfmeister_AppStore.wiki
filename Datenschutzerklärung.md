@@ -1,1 +1,1 @@
-Die App erfasst keinerlei personenbezogene Daten.
+Die App "Schimpfmeister" erfasst keinerlei personenbezogene Daten.
