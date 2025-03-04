@@ -51,12 +51,20 @@ Für die Erzeugung einer Beschimpfung wird folgender Algorithmus verwendet:
 
 Durch die Kombination der Einträge aus den verschiedenen Wortlisten ergeben sich über 10 Millionen mögliche Schimpfwörter.
 
+<br>
+
 Genaue Berechnung der Anzahl der Schimpfwörter: 
 
 $$
-anzahlKombinationen = anzahlAjektive * anzahlSubstantiveWortanfang * 
-                      ( anzahlSubstantiveMaskulinum + anzahlSubstantiveFemininum + anzahlSubstantiveNeutrum )
+anzahlKombinationen = anzahlAjektive * anzahlSubstantiveWortanfang * anzahlSubstantiveWortende
 $$
+
+wobei gilt: 
+
+$$
+anzahlSubstantiveWortende = anzahlSubstantiveMaskulinum + anzahlSubstantiveFemininum + anzahlSubstantiveNeutrum
+$$
+
 
 <br>
 
