@@ -28,12 +28,14 @@ Die beiden Substantive ergeben ein Komposition.
 
 <br>
 
-In der App sind die folgenden Wortlisten eingebaut, die jeweils aus ca. 150 Einträgen bestehen.
+In der App sind die folgenden Wortlisten eingebaut, die jeweils aus ca. 150 Einträgen bestehen:
 * Adjektive
 * Substantiv für Wortanfang
 * Substantiv Maskulinum
 * Substantiv Femininum
 * Substantiv Neutrum
+
+<br>
 
 Für die Erzeugung einer Beschimpfung wird folgender Algorithmus verwendet:
 * Es wird ein zufälliger Genus (grammatikalisches Geschlecht) ausgewählt: Maskulinum, Femininum, Neutrum
@@ -48,6 +50,13 @@ Für die Erzeugung einer Beschimpfung wird folgender Algorithmus verwendet:
 <br>
 
 Durch die Kombination der Einträge aus den verschiedenen Wortlisten ergeben sich über 10 Millionen mögliche Schimpfwörter.
+
+Genaue Berechnung der Anzahl der Schimpfwörter: 
+
+$$
+anzahlKombinationen = anzahlAjektive * anzahlSubstantiveWortanfang * 
+                      ( anzahlSubstantiveMaskulinum + anzahlSubstantiveFemininum + anzahlSubstantiveNeutrum )
+$$
 
 <br>
 
