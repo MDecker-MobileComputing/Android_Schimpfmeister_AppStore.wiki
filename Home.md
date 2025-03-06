@@ -75,10 +75,14 @@ $$
 
 <br>
 
-| Version | Build-Zeitpunkt | Beschreibung | APK-Datei |
-| ------- | --------------- | ------------ | --------- |
-| 1.0     | 01.03.2025      | App steht seit 4.3.2025 in GooglePlay-Store zur Verfügung | [Release 1.0](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.0) |
-| 1.1     | 06.03.2025      | <div>[Kein neues Schimpfwort bei Display-Drehung mehr](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/issues/2)<br>...</div> | [Release 1.1](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.1) |
-| 1.2     | ... | ... | ... | 
+Auf "Release"-Link klicken, um Beschreibung der Änderungen in dieser Version zu sehen.
+
+<br>
+
+| Version | Build-Zeitpunkt | APK-Datei |
+| ------- | --------------- | --------- |
+| 1.0     | 01.03.2025      | [Release 1.0](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.0) |
+| 1.1     | 06.03.2025      | [Release 1.1](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.1) |
+| 1.2     | ... | ... | 
 
 <br>
