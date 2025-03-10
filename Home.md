@@ -1,4 +1,4 @@
-Schimpfmeister ist eine einfache Android-App, die lustige Schimpfwörter erzeugt wie die folgenden Bespiele erzeugt:
+Schimpfmeister ist eine einfache Android-App, die lustige Schimpfwörter erzeugt, z.B.:
 * Einarmige Flötenschabracke
 * Lumpige Schnarchhexe
 * Kochende Schnodderschrulle
