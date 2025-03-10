@@ -80,9 +80,11 @@ Auf "Release"-Link klicken, um Beschreibung der Änderungen in dieser Version zu
 <br>
 
 | Version | Build-Zeitpunkt | APK-Datei / Change Log |
-| ------- | --------------- | --------- |
+| ------- | --------------- | ---------------------- |
 | 1.0     | 01.03.2025      | [Release 1.0](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.0) |
 | 1.1     | 06.03.2025      | [Release 1.1](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.1) |
 | 1.2     | 09.03.2025      | [Release 1.2](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.2) | 
+| 1.3     | 10.03.2025      | [Release 1.3](https://github.com/MDecker-MobileComputing/Android_Schimpfmeister_AppStore/releases/tag/v1.3) |
+| ...     | ..........      | ... |
 
 <br>
