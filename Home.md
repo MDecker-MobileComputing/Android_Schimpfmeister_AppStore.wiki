@@ -5,7 +5,7 @@ Schimpfmeister ist eine einfache Android-App, die lustige Schimpfwörter erzeugt
 * Wüster Würgfänger
 
 
-Die App ist ein Portierung von Schimpfolino, einem mikrocontroller-basiertem Gadget von Nikolai Radke:
+Die App ist ein Portierung von Schimpfolino, einem Mikrocontroller-basiertem Gadget von Nikolai Radke:
 * [Homepage von Schimpfolino](https://nikolairadke.de/monstermaker/schimpfolino.html)
 * [GitHub Repo von Schimpfolino](https://github.com/NikolaiRadke/Schimpfolino)
 * [Artikel über Schimpfolino auf heise.de (September 2024)](https://heise.de/-9857007)
